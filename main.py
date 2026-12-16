@@ -6,5 +6,6 @@ num2 = int(second)
 
 result1 = num1 + num2
 result2 = num1 - num2
+result3 = num1 * num2
 
 print("Sum:", result)
